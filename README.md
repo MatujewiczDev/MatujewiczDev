@@ -6,6 +6,8 @@ Robię strony internetowe dla firm od zera, w czystym kodzie. Bez WordPressa, be
 
 * Strony wizytówki, strony firmowe i katalogi produktów pisane od podstaw (z naciskiem na lekki kod, 100/100 w Google Lighthouse i pełne dopasowanie pod telefony).
 * Audyty SEO i poprawę wydajności gotowych stron (struktura kodu, szybkość ładowania, dane strukturalne, indeksacja w Google i Bing).
+* Kalkulatory wyceny, katalogi B2B z zapytaniem ofertowym i lekkie sklepy.
+* Asystenta AI na stronę i proste automatyzacje dla firm (rezerwacje, zapytania, formularze).
 * Stałą opiekę techniczną i administrację (kopie zapasowe, aktualizacje, bieżące poprawki i rozbudowa).
 
 ## Przykłady i realizacje
