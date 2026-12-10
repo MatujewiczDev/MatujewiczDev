@@ -12,8 +12,10 @@ Robię strony internetowe dla firm od zera, w czystym kodzie. Bez WordPressa, be
 
 ## Przykłady i realizacje
 
+* [biuro-abakus.pl](https://biuro-abakus.pl/) (strona biura rachunkowego z Bytomia i Białegostoku, przeniesiona z WordPressa na lekki kod, [opis realizacji](https://matujewiczdev.pl/realizacja-biuro-abakus))
 * [mkinvest-domy.pl](https://mkinvest-domy.pl/) (strona inwestycji deweloperskiej w Chwaszczynie)
-* [matujewiczdev.pl](https://matujewiczdev.pl/) (moja strona główna oraz dema: vera-dental, stalmet-pro, atelier-forma, krono)
+* [matujewiczdev.pl](https://matujewiczdev.pl/) (moja strona główna)
+* [Dema pokazowe](https://matujewiczdev.pl/realizacje) do przeklikania, to strony demonstracyjne, nie wdrożenia dla klientów: KRONO (sklep wnętrzarski), VERA DENTAL (klinika z rezerwacją online), STALMET PRO (hurtownia B2B), ATELIER FORMA (pracownia wnętrz), KALENICA (budowa domów z kalkulatorem), ŻAR (bistro z kartą i rezerwacją stolika)
 
 ## Kontakt
 
